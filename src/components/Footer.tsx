@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-type SocialIconName = "instagram" | "x" | "pixiv" | "spotify" | "suno";
+type SocialIconName = "instagram" | "x" | "pixiv" | "spotify" | "suno" | "youtube";
 
 const socialLinks = [
   { label: "Instagram", href: "https://www.instagram.com/noctalypse/", icon: "instagram" },
@@ -11,7 +11,8 @@ const socialLinks = [
     href: "https://open.spotify.com/show/6eYQGtjjda25VOK3wVHqgu?si=xySCLbQjQGGyU1f3HQWurA",
     icon: "spotify"
   },
-  { label: "Suno", href: "https://suno.com/@caelyndor_bard", icon: "suno" }
+  { label: "Suno", href: "https://suno.com/@caelyndor_bard", icon: "suno" },
+  { label: "YouTube", href: "https://www.youtube.com/@caelyndor_bard", icon: "youtube" }
 ] satisfies { label: string; href: string; icon: SocialIconName }[];
 
 const footerNav = [
@@ -104,6 +105,12 @@ function SocialIcon({ name }: { name: SocialIconName }) {
           <path d="M5.2 13.2c1.4 2.9 3.9 4.8 6.9 4.8 3.1 0 5.5-2.1 6.7-5.1" />
           <path d="M8.2 12.8c.8-1.2 2-1.9 3.5-1.9 1.8 0 3.2 1 4.1 2.4" />
           <path d="M8.2 12.8c.9 1.4 2 2.2 3.8 2.2 1.6 0 2.9-.7 3.8-1.7" />
+        </svg>
+      ) : null}
+      {name === "youtube" ? (
+        <svg viewBox="0 0 24 24" focusable="false">
+          <rect x="3.6" y="6.4" width="16.8" height="11.2" rx="3.4" />
+          <path d="M10.4 9.6v4.8l4.1-2.4z" />
         </svg>
       ) : null}
     </span>
