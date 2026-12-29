@@ -20,11 +20,6 @@
   box-shadow: var(--shadow-soft);
 }
 
-.videos-player__frame--short {
-  width: min(100%, calc(76svh * 9 / 16));
-  aspect-ratio: 9 / 16;
-}
-
 .videos-player__frame iframe,
 .videos-player__frame button,
 .videos-player__frame img {

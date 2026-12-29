@@ -11,15 +11,16 @@ test("el feed se lee con entidades y shorts", () => {
   assert.equal(feed.length, 2);
   assert.equal(feed[0].title, "Yuki & Rubí 'x'");
   assert.equal(feed[0].short, false);
-  assert.equal(inferCategory(feed[1]), "shorts");
+  assert.equal(feed[1].short, true);
   assert.deepEqual(parseYoutubeFeed("<html>error</html>"), []);
 });
 
-test("la unión no duplica, conserva duración y ordena por fecha", () => {
+test("la unión no duplica ni incluye shorts, conserva duración y ordena por fecha", () => {
   const known = videoCatalog[3];
   const merged = mergeVideos(videoCatalog, [
     { id: "aaaaaaaaaaa", title: "Nuevo", published: "2027-01-01T00:00:00Z" },
-    { id: known.id, title: "Renombrado", published: known.published, short: known.short }
+    { id: known.id, title: "Renombrado", published: known.published },
+    { id: "bbbbbbbbbbb", title: "Un short", published: "2027-01-02T00:00:00Z", short: true }
   ]);
   assert.equal(merged.length, videoCatalog.length + 1);
   assert.equal(merged[0].id, "aaaaaaaaaaa");

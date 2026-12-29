@@ -44,9 +44,7 @@ export function VideosBrowser({ videos }: { videos: VideoItem[] }) {
         role="region"
         aria-label="Reproductor de video"
       >
-        <div
-          className={`videos-player__frame${selected.category === "shorts" ? " videos-player__frame--short" : ""}`}
-        >
+        <div className="videos-player__frame">
           {playing ? (
             <iframe
               key={selected.id}

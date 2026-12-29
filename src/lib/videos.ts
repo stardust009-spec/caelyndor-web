@@ -21,9 +21,8 @@ export function parseYoutubeFeed(xml: string): VideoSource[] {
   });
 }
 
-export function inferCategory({ title, short, category }: VideoSource): VideoCategory {
+export function inferCategory({ title, category }: VideoSource): VideoCategory {
   if (category) return category;
-  if (short) return "shorts";
   if (/audiolibro|\bparte \d+\/\d+/i.test(title)) return "audiolibros";
   if (/\bOST\b|banda sonora/i.test(title)) return "musica";
   return "cortos";
@@ -38,12 +37,11 @@ export function cleanTitle(title: string) {
   return clean || title;
 }
 
-/** Une catálogo y feed sin duplicar; del feed manda el título vigente. */
+/** Une catálogo y feed sin duplicar ni incluir shorts; del feed manda el título vigente. */
 export function mergeVideos(catalog: VideoSource[], feed: VideoSource[]): VideoItem[] {
   const byId = new Map(catalog.map((video) => [video.id, video]));
   for (const video of feed) {
-    const known = byId.get(video.id);
-    byId.set(video.id, { ...known, ...video, short: video.short || known?.short });
+    if (!video.short) byId.set(video.id, { ...byId.get(video.id), ...video });
   }
   return [...byId.values()]
     .sort((a, b) => Date.parse(b.published) - Date.parse(a.published))
