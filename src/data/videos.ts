@@ -38,6 +38,10 @@ export const videoCategories: { value: VideoCategory; label: string }[] = [
 ];
 
 export const videoCatalog: VideoSource[] = [
+  { id: "gzt8mjyoHiA", title: "Nunca había visto a mi mamá así ❄️⚔️ Nayara vs Orvhal #Shorts #caelyndor #anime", published: "2026-12-29T13:31:17.000Z", seconds: 36, short: true },
+  { id: "jqXwgUHGQQA", title: "NAYARA VS ORVHAL: Glacies Hastam ❄️ | Corto anime | Crónicas de Caelyndor (ES SUB)", published: "2026-12-29T13:06:56.000Z", seconds: 740 },
+  { id: "2tAXYY66Sn8", title: "Nadie se prepara para un soporte 🎻🌹 YA DISPONIBLE #shorts  #caelyndor #anime", published: "2026-12-29T12:59:23.000Z", seconds: 33, short: true },
+  { id: "wQ0twlnDFho", title: "Aria y Adagio vs Connell | Poema de Bragi | Anime original Crónicas de Caelyndor (ES SUB)", published: "2026-12-29T12:52:01.000Z", seconds: 872 },
   { id: "Z7jDZOLjbSg", title: "NAYARA VS ORVHAL — Glacies Hastam ❄️ | International Festival Cut (ENG SUB)", published: "2026-12-28T22:14:24.000Z", seconds: 650 },
   { id: "cdbPE2DFzYw", title: "NAYARA VS ORVHAL: Glacies Hastam ❄️ | Corto anime | Crónicas de Caelyndor", published: "2026-12-23T15:11:54.000Z", seconds: 704 },
   { id: "TTa6G3ee9bs", title: "Fuego y Hielo contra un Titán de Lava | Yuki & Rubí vs. Ifrit — Crónicas de Caelyndor", published: "2026-12-21T13:27:18.000Z", seconds: 165 },
