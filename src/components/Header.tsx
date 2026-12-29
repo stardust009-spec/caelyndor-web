@@ -13,6 +13,7 @@ const navItems = [
   { href: "/relatos", label: "Relatos" },
   { href: "/cronologia", label: "Cronología" },
   { href: "/musica", label: "Música" },
+  { href: "/videos", label: "Videos" },
   { href: "/arte", label: "Arte" },
   { href: "/descargas", label: "Descargas" },
   { href: "/nuevo-libro", label: "Nuevo Libro" },

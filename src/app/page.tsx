@@ -38,6 +38,7 @@ const indice = [
   { href: "/personajes", label: "Personajes", text: "Rostros atravesados por heridas, pactos y lealtades inestables." },
   { href: "/relatos", label: "Relatos", text: CASA_OBJETO_INFO.libro.hint },
   { href: "/musica", label: "Música", text: CASA_OBJETO_INFO.vitrola.hint },
+  { href: "/videos", label: "Videos", text: "Cortos animados, videoclips y audiolibros del canal de Caelyndor." },
   { href: "/cronologia", label: "Cronología", text: "Eras, rupturas y guerras ordenadas para leer el mundo sin apagar su misterio." },
   { href: "/archivo", label: "Archivo", text: "Reinos, glosario, bestiario y documentos listos para crecer." },
   { href: "/libros", label: "Libros", text: "La saga y sus volúmenes." },

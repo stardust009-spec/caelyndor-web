@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/relatos`, lastModified, changeFrequency: "weekly", priority: 0.9 },
     { url: `${SITE_URL}/libros`, lastModified, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/musica`, lastModified, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${SITE_URL}/videos`, lastModified, changeFrequency: "weekly", priority: 0.7 },
     { url: `${SITE_URL}/cronologia`, lastModified, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/arte`, lastModified, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/descargas`, lastModified, changeFrequency: "monthly", priority: 0.6 },
