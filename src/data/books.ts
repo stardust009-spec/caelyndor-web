@@ -55,7 +55,7 @@ export const books: Book[] = [
     title: "Sizigia",
     subtitle: "La Compasión también es Violencia",
     metadata: "Saga Troncal · Libro I",
-    status: "Pulido cerrado en ambas partes / portada disponible",
+    status: "Partes 1 y 2 listas para imprenta / portada disponible",
     caption:
       "Cuando el hielo aprende a obedecer demasiado bien, una anomalía aparece en Glaciem para abrir una grieta donde el deber había enterrado la humanidad.",
     blurb:
@@ -71,7 +71,7 @@ export const books: Book[] = [
     title: "Kaelión el incómodo",
     subtitle: "La Tragedia del Incómodo",
     metadata: "Saga Troncal · Libro II",
-    status: "Pulido / portada disponible",
+    status: "Listo para imprenta / portada disponible",
     caption:
       "Un príncipe nacido para conquistar descubre que negarse a quemar un reino puede ser la traición más imperdonable de todas.",
     blurb:
@@ -86,7 +86,7 @@ export const books: Book[] = [
     order: 3,
     title: "El Aura Mágica",
     metadata: "Saga Troncal · Libro III",
-    status: "Versión final / pulido",
+    status: "Pendiente de pulido / portada disponible",
     caption:
       "En Sylvalis, una deuda de gratitud abre un sendero donde la magia deja de ser teoría y empieza a preguntar qué significa existir.",
     blurb:
@@ -116,7 +116,7 @@ export const books: Book[] = [
     order: 5,
     title: "El Teatro del Orgullo",
     metadata: "Saga Troncal · Libro V",
-    status: "Pulido / portada disponible",
+    status: "Listo para imprenta / portada disponible",
     caption:
       "En Luzabrasa, el fuego sube al escenario para enfrentar lo que el orgullo calla cuando el amor ya no cabe en silencio.",
     blurb:
@@ -131,7 +131,7 @@ export const books: Book[] = [
     order: 6,
     title: "Eryndhel: El Deseo de la Fe",
     metadata: "Saga Troncal · Libro VI",
-    status: "Pulido / portada disponible",
+    status: "Listo para imprenta / portada disponible",
     caption:
       "Cuando la fe deja de ser certeza y se vuelve pregunta, una puerta antigua obliga al grupo a medir el peso real de sus deseos.",
     blurb:
@@ -147,7 +147,7 @@ export const books: Book[] = [
     title: "La Guerra de los Mitos",
     subtitle: "Juramentos de Escarcha y Sol",
     metadata: "Saga Troncal · Libro VII",
-    status: "Pulido / portada disponible",
+    status: "Pendiente de pulido / portada disponible",
     caption:
       "Cuando una carta anuncia la guerra, los continentes dejan de ser mapas y los mitos comienzan a reclamar sangre, fe y memoria.",
     blurb:
@@ -162,7 +162,7 @@ export const books: Book[] = [
     order: 8,
     title: "El Rey Ceniza",
     metadata: "Saga Troncal · Libro VIII · Parte 1",
-    status: "Primera parte / pendiente de pulido",
+    status: "Primera parte / pendiente de pulido / portada disponible",
     caption:
       "En las ruinas de un linaje marcado por fuego y traición, Kaen comienza a descubrir que algunas coronas no se heredan: se sobreviven.",
     blurb:
@@ -177,7 +177,7 @@ export const books: Book[] = [
     order: 9,
     title: "La Llama Inextinguible",
     metadata: "Saga Troncal · Libro IX",
-    status: "Pulido / portada disponible",
+    status: "Pendiente de pulido / portada disponible",
     caption:
       "Cuando el mundo exige consecuencias, una sentencia con nombre propio comienza a perseguir la verdad detrás de la Ruptura del Velo.",
     blurb:
@@ -193,7 +193,7 @@ export const books: Book[] = [
     title: "La Rosa & El Ruiseñor",
     seriesLine: "Aria & Adagio",
     metadata: "Spin-offs · Aria & Adagio",
-    status: "Pulido / portada disponible",
+    status: "En pulido / portada disponible",
     caption:
       "En Vellacanta, donde la música viste la tragedia de belleza, dos hermanos descubren que algunas canciones solo nacen después de sangrar.",
     blurb:
@@ -209,7 +209,7 @@ export const books: Book[] = [
     title: "Faelan Susurro Nocturno",
     subtitle: "La Bestia, la Flor y la Muerte",
     metadata: "Spin-offs · Minisaga de Faelan",
-    status: "Pendiente de confirmar",
+    status: "Pendiente de pulido / portada disponible",
     caption:
       "Faelan renació con demasiada memoria, demasiada herida y una sola certeza: esta vez no será una nota al margen en la vida de nadie.",
     blurb:
@@ -225,7 +225,7 @@ export const books: Book[] = [
     title: "Iris y la Bruja del Fervor",
     seriesLine: "Una historia de Iris y Noctalypse",
     metadata: "Spin-offs · Aelvarenne",
-    status: "Pulido / portada disponible",
+    status: "En pulido / portada disponible",
     caption:
       "Hace cuarenta y seis años que no llueve sobre Aelvarenne. Todos conocen el nombre de la bruja; nadie pregunta qué le hicieron.",
     blurb:
@@ -240,7 +240,7 @@ export const books: Book[] = [
     order: 1,
     title: "El Escritorio de Destino",
     metadata: "Historias Paralelas · Especial de Caelyndor",
-    status: "Pulido / portada disponible",
+    status: "Pendiente de pulido / portada disponible",
     caption:
       "Cuando el héroe destinado desaparece, Caelyndor debe conformarse con cuatro personas cansadas, peligrosas y emocionalmente imposibles de administrar.",
     blurb:
@@ -256,7 +256,7 @@ export const books: Book[] = [
     title: "La hidra que no existía",
     seriesLine: "Un caso de Valdemar Nocturne",
     metadata: "Historias Paralelas · Caso de Valdemar Nocturne",
-    status: "Pulido / portada disponible",
+    status: "Pendiente de pulido / portada disponible",
     caption:
       "En los pantanos de Mírelo, una hidra imposible empieza a matar gente… aunque Valdemar Nocturne está casi seguro de que las hidras no existen.",
     blurb:
@@ -272,7 +272,7 @@ export const books: Book[] = [
     title: "No todo camino abierto es inocente",
     seriesLine: "Lyzi",
     metadata: "Historias Paralelas · Relato de Sylvalis",
-    status: "Pulido / portada disponible",
+    status: "Pendiente de pulido / portada disponible",
     caption:
       "En Sylvalis, una ramita imposible obliga a Lyzi a preguntarse qué clase de fuerza nace cuando cuidar ya no parece suficiente.",
     blurb:
@@ -288,7 +288,7 @@ export const books: Book[] = [
     title: "El Octavo Inquisidor",
     subtitle: "El Evangelio del Silencio",
     metadata: "Historias Paralelas · Minisaga gótica",
-    status: "Pendiente de confirmar",
+    status: "Pendiente de pulido / portada disponible",
     caption:
       "Después de morir en Otrera, Gabriel Thorn despierta sin latido, sin calor y sin nombre… hasta que la Iglesia convierte su vacío en arma.",
     blurb:
