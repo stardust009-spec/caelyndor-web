@@ -71,7 +71,7 @@ export const books: Book[] = [
     title: "Kaelión el incómodo",
     subtitle: "La Tragedia del Incómodo",
     metadata: "Saga Troncal · Libro II",
-    status: "Pulido / portada pendiente",
+    status: "Pulido / portada disponible",
     caption:
       "Un príncipe nacido para conquistar descubre que negarse a quemar un reino puede ser la traición más imperdonable de todas.",
     blurb:
@@ -131,7 +131,7 @@ export const books: Book[] = [
     order: 6,
     title: "Eryndhel: El Deseo de la Fe",
     metadata: "Saga Troncal · Libro VI",
-    status: "Pulido / portada pendiente",
+    status: "Pulido / portada disponible",
     caption:
       "Cuando la fe deja de ser certeza y se vuelve pregunta, una puerta antigua obliga al grupo a medir el peso real de sus deseos.",
     blurb:
