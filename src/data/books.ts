@@ -101,7 +101,7 @@ export const books: Book[] = [
     order: 4,
     title: "La Forja de las Auras",
     metadata: "Saga Troncal · Libro IV",
-    status: "Pendiente de pulido / portada pendiente",
+    status: "Pendiente de pulido / portada disponible",
     caption:
       "Cuando la técnica ya no basta, Yuki debe cruzar las Montañas Doble Sol para descubrir que el aura no se domina: se escucha.",
     blurb:
@@ -147,7 +147,7 @@ export const books: Book[] = [
     title: "La Guerra de los Mitos",
     subtitle: "Juramentos de Escarcha y Sol",
     metadata: "Saga Troncal · Libro VII",
-    status: "Pulido / portada pendiente",
+    status: "Pulido / portada disponible",
     caption:
       "Cuando una carta anuncia la guerra, los continentes dejan de ser mapas y los mitos comienzan a reclamar sangre, fe y memoria.",
     blurb:
