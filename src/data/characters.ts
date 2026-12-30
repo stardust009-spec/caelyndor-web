@@ -115,7 +115,7 @@ export const characters: Character[] = [
     role: "Reina de Glaciem; contrapunto, refugio y filo silencioso",
     affinity: "Hielo / Memoria / Quietud",
     accent: "#8bc6df",
-    image: assetImage("yuki_canon_portrait_v02.png"),
+    image: assetImage("yuki_canon_portrait_v02.webp"),
     profileAudio: {
       enabled: true,
       title: "Yuki Arhess — Crónica de personaje",
@@ -285,7 +285,7 @@ export const characters: Character[] = [
     role: "Fuerza axial, mito y amenaza",
     affinity: "Sombra / Eclipse / Abismo",
     accent: "#7b5ca8",
-    image: assetImage("noct_canon_portrait_v3.png"),
+    image: assetImage("noct_canon_portrait_v3.webp"),
     profileAudio: {
       enabled: true,
       title: "Noctalypse — Crónica de personaje",
@@ -293,8 +293,6 @@ export const characters: Character[] = [
       src: audioAsset("noctalypse-profile-summary.m4a"),
       kind: "character-summary"
     },
-    portraitPosition: "50% 18%",
-    portraitScale: 1.12,
     description: "Mas que enemigo, una presion sobre la realidad: el nombre que el mundo evita pronunciar entero.",
     story:
       "Nadie sabe con certeza de dónde vino Noctalypse. En tiempos antiguos, Lyzi fue una de las primeras presencias que lo vio de verdad y le enseñó lenguaje, costumbres humanas y contención emocional. Después, Rubí fue su primer amor antes de revivirlo y antes de que él perdiera la memoria. Más tarde, amnésico en Glaciem, Noct se enamoró de Yuki y juró protegerla. Camina entre esas memorias intentando no agrandar su caos emocional, pero sin negar lo que cada vínculo dejó en él.",
@@ -497,7 +495,7 @@ export const characters: Character[] = [
     role: "Protagonista de fractura y voluntad",
     affinity: "Fuego / Sangre / Juramento",
     accent: "#c84b4b",
-    image: assetImage("rubi_canon_portrait_v02.png"),
+    image: assetImage("rubi_canon_portrait_v02.webp"),
     profileAudio: {
       enabled: true,
       title: "Rubí Kaelynn Vaer'Solyn — Crónica de personaje",
@@ -676,7 +674,7 @@ export const characters: Character[] = [
     role: "Vínculo, intuición y tránsito",
     affinity: "Astral / Eco / Velo",
     accent: "#a77aff",
-    image: assetImage("lyzi_canon_portrait_v02.png"),
+    image: assetImage("lyzi_canon_portrait_v02.webp"),
     profileAudio: {
       enabled: true,
       title: "Lyzi — Crónica de personaje",
@@ -857,7 +855,7 @@ export const characters: Character[] = [
     role: "Estrategia, frontera y deber",
     affinity: "HIELO / LEALTAD / MURALLA",
     accent: "rgba(130, 170, 190, 0.30)",
-    image: assetImage("halrik_canon_portrait.png"),
+    image: assetImage("halrik_canon_portrait.webp"),
     profileAudio: {
       enabled: true,
       title: "Halrik de Hyldran — Crónica de personaje",
@@ -865,8 +863,6 @@ export const characters: Character[] = [
       src: audioAsset("halrik-profile-summary.m4a"),
       kind: "character-summary"
     },
-    portraitPosition: "50% 18%",
-    portraitScale: 1.08,
     description: "Ancla militar de Glaciem, preciso en la crisis y leal hasta el peso silencioso de las órdenes imposibles.",
     story:
       "Halrik de Hyldran fue reconocido desde niño por una acción de lealtad nacida antes de todo juramento. Al entregar una verdad necesaria cuando el miedo habría justificado el silencio, recibió el título Leal sin Juramento. Con el tiempo ingresó al servicio de Glaciem como soldado. Su disciplina, temple y capacidad de permanecer bajo presión lo llevaron a ascender hasta convertirse en Capitán de la Guardia Real. Durante las grandes crisis de Glaciem, su frase “La Reina todavía está aquí. Glaciem todavía respira.” se convirtió en lema nacional. En su etapa actual ejerce como Canciller de Glaciem: ya no protege solo con espada o guardia, sino con documentos, decisiones, estructura, memoria institucional y presencia política.",
@@ -1070,7 +1066,7 @@ export const characters: Character[] = [
     role: "Dogma, deber y fractura moral",
     affinity: "LLAMA / DOGMA / REDENCIÓN",
     accent: "rgba(210, 190, 170, 0.30)",
-    image: assetImage("alistair_canon_portrait.png"),
+    image: assetImage("alistair_canon_portrait.webp"),
     profileAudio: {
       enabled: true,
       title: "Alistair Valerius — Crónica de personaje",
@@ -1078,8 +1074,6 @@ export const characters: Character[] = [
       src: audioAsset("alistair-valerius-profile-summary.m4a"),
       kind: "character-summary"
     },
-    portraitPosition: "50% 18%",
-    portraitScale: 1.08,
     description: "Preceptor de Aethel Cineris, formado por la necesidad y la ley absoluta; una llama disciplinada que empieza a descubrir el peso de proteger.",
     story:
       "Alistair fue formado por Aethel Cineris para dividir el mundo entre lo necesario y lo innecesario, entre pureza y corrupción, entre orden y amenaza. Su talento y disciplina lo llevaron al rango de Sexto Preceptor de la Llama Inextinguible. Fue enviado para ejecutar al cuarteto tras la Ruptura del Velo, pero su camino atraviesa derrota, revelación, vergüenza y una dignificación difícil: no la absolución inmediata, sino la posibilidad de elegir otra forma de necesidad.",
@@ -1283,7 +1277,7 @@ export const characters: Character[] = [
     role: "Asesino ciego de la Cuchilla Tenue; filo del Aire y deudor de cuatro silbatos",
     affinity: "Aire / Silencio / Aura",
     accent: "#8a94a6",
-    image: assetImage("faelan_canon_portrait_v2.png"),
+    image: assetImage("faelan_canon_portrait_v2.webp"),
     profileAudio: {
       enabled: true,
       title: "Faelan — Crónica de personaje",
@@ -1291,8 +1285,6 @@ export const characters: Character[] = [
       src: audioAsset("faelan-profile-summary.m4a"),
       kind: "character-summary"
     },
-    portraitPosition: "50% 20%",
-    portraitScale: 1.1,
     description: "Un recaudador de impuestos renacido elfo y forjado como asesino: ciego, cubierto de cicatrices, lee el aura antes que el rostro y cobra caras sus advertencias.",
     identityPhrase:
       "El Susurro Nocturno: un recaudador de impuestos al que nadie respetó murió sin gloria y renació elfo — y pasó dos vidas aprendiendo a no ser visto, hasta que dejó de necesitar los ojos para conseguirlo.",
@@ -1404,7 +1396,7 @@ export const characters: Character[] = [
     affinity: "Fuego / Forja / Memoria",
     accent: "#f0c75e",
     faction: "Dragones Soberanos",
-    image: assetImage("fulgor_canon_portrait.png"),
+    image: assetImage("fulgor_canon_portrait.webp"),
     profileAudio: {
       enabled: true,
       title: "Fulgor — Crónica de personaje",
@@ -1590,7 +1582,7 @@ export const characters: Character[] = [
     role: "Legado, duda y resplandor fracturado",
     affinity: "Solar / Plata / Herencia",
     accent: "#d8c88f",
-    image: assetImage("aelwyn_canon_portrait.png"),
+    image: assetImage("aelwyn_canon_portrait.webp"),
     profileAudio: {
       enabled: true,
       title: "Aelwyn Solrenhal — Crónica de personaje",
@@ -1775,7 +1767,7 @@ export const characters: Character[] = [
     role: "Brujeria, juego y amenaza lateral",
     affinity: "Luna / Calabaza / Sortilegio",
     accent: "#d0834f",
-    image: assetImage("temariC_canon_portrait.png"),
+    image: assetImage("temariC_canon_portrait.webp"),
     description: "Su encanto parece inocente hasta que el mundo recuerda que algunas bromas tambien son maldiciones.",
     visualCanon: ["Naranjas apagados", "Silueta juguetona pero oscura", "Detalles lunares y de brujeria"]  },
   {
@@ -1785,7 +1777,7 @@ export const characters: Character[] = [
     role: "Custodio, resistencia y deuda antigua",
     affinity: "Piedra / Hierro / Fortaleza",
     accent: "#9a8f7b",
-    image: assetImage("odrim_canon_portrait.png"),
+    image: assetImage("odrim_canon_portrait.webp"),
     anatomyNote: {
       short: "12 dedos funcionales de nacimiento, seis en cada mano.",
       extended: "Posee 12 dedos funcionales de nacimiento —seis en cada mano—, una singularidad anatómica que alimenta su precisión en la digitación arcana compleja."
@@ -1799,7 +1791,7 @@ export const characters: Character[] = [
     role: "Nobleza, secreto y deuda heredada",
     affinity: "Cristal / Linaje / Juramento",
     accent: "#c7a7ff",
-    image: assetImage("lira_canon_portrait.png"),
+    image: assetImage("lira_canon_portrait.webp"),
     description: "Una figura de salon y sentencia, entrenada para convertir la delicadeza en una forma precisa de poder.",
     visualCanon: ["Elegancia palida", "Detalles de nobleza arcana", "Mirada contenida y ceremonial"]  },
   {
@@ -1809,7 +1801,7 @@ export const characters: Character[] = [
     role: "Voz, altura y presagio",
     affinity: "Viento / Canto / Presagio",
     accent: "#9ccce8",
-    image: assetImage("aria_canon_portrait.png"),
+    image: assetImage("aria_canon_portrait.webp"),
     profileAudio: {
       enabled: true,
       title: "Aria Ventoleve — Crónica de personaje",
@@ -1994,7 +1986,7 @@ export const characters: Character[] = [
     role: "Contrapeso, disciplina y cadencia",
     affinity: "Viento / Ritmo / Guardia",
     accent: "#7fb4c8",
-    image: assetImage("adagio_canon_portrait.png"),
+    image: assetImage("adagio_canon_portrait.webp"),
     profileAudio: {
       enabled: true,
       title: "Adagio Ventoleve — Crónica de personaje",
@@ -2185,7 +2177,7 @@ export const characters: Character[] = [
     role: "Poder extranjero, rito y hambre de dominio",
     affinity: "Arena / Sombra / Rito",
     accent: "#b47a55",
-    image: assetImage("kaal_canon_portrait.png"),
+    image: assetImage("kaal_canon_portrait.webp"),
     description: "Trae consigo una ley antigua, seca y feroz, como si cada palabra hubiese cruzado un desierto de huesos.",
     visualCanon: ["Tonos arena oscura", "Ornamentos rituales", "Presencia imponente y ceremonial"]  },
   {
@@ -2195,9 +2187,7 @@ export const characters: Character[] = [
     role: "Misterio, ruina y luz persistente",
     affinity: "VIOLETA / CENIZA / PRESAGIO",
     accent: "rgba(170, 120, 230, 0.30)",
-    image: assetImage("xirian_canon_portrait.png"),
-    portraitPosition: "50% 18%",
-    portraitScale: 1.08,
+    image: assetImage("xirian_canon_portrait.webp"),
     description: "Una presencia apenas visible entre cenizas y señales, como una luz violeta que insiste en no apagarse del todo.",
     visualCanon: ["Luz violeta persistente", "Presagio entre cenizas", "Misterio apenas visible"]  },
   {
@@ -2207,7 +2197,7 @@ export const characters: Character[] = [
     role: "Precisión, captura y equilibrio",
     affinity: "VIDA / HILO / CAPTURA",
     accent: "rgba(176, 58, 58, 0.30)",
-    image: assetImage("levia_canon_portrait.png"),
+    image: assetImage("levia_canon_portrait.webp"),
     profileAudio: {
       enabled: true,
       title: "Levia Thanis — Crónica de personaje",
@@ -2215,8 +2205,6 @@ export const characters: Character[] = [
       src: audioAsset("levia-thanis-profile-summary.m4a"),
       kind: "character-summary"
     },
-    portraitPosition: "50% 18%",
-    portraitScale: 1.08,
     description: "La mano que Velamentum envía cuando una orden no debe fallar: una ejecutora de precisión absoluta que lee la vida como cartografía de captura.",
     story:
       "Levia emerge como figura consolidada de Velamentum antes o durante la búsqueda de Aelwyn. En algún punto de su carrera organiza o toma control de La Casa de las Moiras, transformándola de red de asesinos en herramienta de captura fina para Velamentum. Cuando Xirian fracasa al intentar replicar el poder lumenari en recipientes sacrificables, la encarga traer lumenari vivos. Levia acepta por la causa, no por crueldad. Su cacería es metódica: primero fragmentos, luego rastros, después la fuente. Ese camino la conduce inevitablemente hacia Aelwyn Solrenhal, hija de la última lumenari conocida, estructura estable y objetivo de valor absoluto.",
@@ -2374,9 +2362,7 @@ export const characters: Character[] = [
     role: "Reina madre de Glaciem y autoridad contenida",
     affinity: "HIELO / CORONA / DEBER",
     accent: "rgba(159, 207, 213, 0.30)",
-    image: assetImage("nayara_canon_portrait.png"),
-    portraitPosition: "50% 18%",
-    portraitScale: 1.08,
+    image: assetImage("nayara_canon_portrait.webp"),
     description: "La Regina Glaciei que sostuvo el deber con cálculo sereno hasta ceder el trono a su hija Yuki; madre y reina, con una ternura que rara vez se permite mostrarse.",
     visualCanon: ["Autoridad glacial", "Corona y deber", "Ternura contenida bajo compostura regia"]  },
   {
@@ -2386,9 +2372,7 @@ export const characters: Character[] = [
     role: "Archimago, testigo y memoria del trono",
     affinity: "HIELO / SABIDURÍA / SILENCIO",
     accent: "rgba(120, 160, 190, 0.30)",
-    image: assetImage("valthor_canon_portrait.png"),
-    portraitPosition: "50% 18%",
-    portraitScale: 1.08,
+    image: assetImage("valthor_canon_portrait.webp"),
     description: "Testigo del ascenso de Nayara, del exilio de Kaelión y del nacimiento de Yuki; un sabio antiguo que sostiene el reino con silencio y estructura.",
     story: "Valthor fue testigo del ascenso de Nayara, del exilio de Kaelión y del nacimiento de Yuki. Como miembro fundador del Alto Consejo, su deber ha sido mantener la estructura del trono, aunque su corazón haya deseado romperla en más de una ocasión. Fue él quien guió a Yuki en los protocolos post-Ritual, y quien le informó —con dolor visible— del destino de Lielle. Nadie ha llorado por más personas en silencio que él. Y, sin embargo, sigue firme.",
     personality: "Serio, aunque no siempre; sabio, paciente como el hielo que no se rompe. Observa más de lo que habla. Su compasión es estructurada, su dolor antiguo y reprimido.",
@@ -2400,9 +2384,7 @@ export const characters: Character[] = [
     role: "Reina caída y vigía del Velo",
     affinity: "CORONA / VELO / VIGILIA",
     accent: "rgba(210, 120, 90, 0.30)",
-    image: assetImage("aelrhyssa_canon_portrait.png"),
-    portraitPosition: "50% 18%",
-    portraitScale: 1.08,
+    image: assetImage("aelrhyssa_canon_portrait.webp"),
     description: "Última reina de Lirethar, el reino élfico destruido antes del incidente del Velo. Su corona sobrevive como vigilia: fue su mirada la primera en advertir lo que empujaba desde el otro lado.",
     visualCanon: ["Realeza élfica antigua", "Corona como memoria, no como adorno", "Vigilia serena frente al Velo"]  },
   {
@@ -2412,9 +2394,7 @@ export const characters: Character[] = [
     role: "Fuerza superior, hambre y ruptura",
     affinity: "FUEGO / DEMONIO / DEVORACIÓN",
     accent: "rgba(220, 70, 45, 0.32)",
-    image: assetImage("zarthus_canon_portrait.png"),
-    portraitPosition: "50% 18%",
-    portraitScale: 1.08,
+    image: assetImage("zarthus_canon_portrait.webp"),
     description: "Entidad demoníaca de fuego consumidor, una amenaza cuya presencia vuelve evidente que no toda llama busca iluminar.",
     visualCanon: ["Fuego consumidor", "Amenaza superior", "Hambre y ruptura"]  },
   {
@@ -2425,9 +2405,7 @@ export const characters: Character[] = [
     affinity: "CENIZA / OBSIDIANA / TRONO",
     accent: "rgba(170, 65, 45, 0.32)",
     faction: "Sol Negro",
-    image: assetImage("kaen_canon_portrait.png"),
-    portraitPosition: "50% 18%",
-    portraitScale: 1.08,
+    image: assetImage("kaen_canon_portrait.webp"),
     description: "Heredero Varthalion reconstruido por Xirian, marcado por Rha’gados, obsidiana y una voluntad que intenta convertir heridas en corona.",
     visualCanon: [
       "Integrante del Sol Negro.",
@@ -2441,9 +2419,7 @@ export const characters: Character[] = [
     affinity: "DIAMANTE / ESCENA / ARAÑA",
     accent: "rgba(235, 210, 170, 0.32)",
     faction: "Sol Negro",
-    image: assetImage("carolina_canon_portrait.png"),
-    portraitPosition: "50% 18%",
-    portraitScale: 1.06,
+    image: assetImage("carolina_canon_portrait.webp"),
     description: "Una Varthalion de escenario y alta costura, capaz de convertir mirada, glamour y percepcion en una forma precisa de dominio.",
     visualCanon: [
       "Integrante del Sol Negro.",
@@ -2457,9 +2433,7 @@ export const characters: Character[] = [
     affinity: "OBSIDIANA / FILO / LEALTAD",
     accent: "rgba(90, 70, 115, 0.32)",
     faction: "Sol Negro",
-    image: assetImage("ashaal_canon_portrait.png"),
-    portraitPosition: "50% 18%",
-    portraitScale: 1.08,
+    image: assetImage("ashaal_canon_portrait.webp"),
     description: "Tiefling intervenida por Xirian y convertida en filo silencioso del Sol Negro; una obediencia precisa que actua donde la luz no llega.",
     visualCanon: [
       "Integrante del Sol Negro.",
@@ -2473,9 +2447,7 @@ export const characters: Character[] = [
     affinity: "ESMERALDA / CONQUISTA / GENERAL",
     accent: "rgba(70, 150, 105, 0.32)",
     faction: "Sol Negro",
-    image: assetImage("valther_canon_portrait.png"),
-    portraitPosition: "50% 18%",
-    portraitScale: 1.06,
+    image: assetImage("valther_canon_portrait.webp"),
     description: "Minotauro ritual de mando pesado, orgullo conquistador y presencia militar; una fortaleza con cuernos que decidio marchar.",
     visualCanon: [
       "Integrante del Sol Negro.",
@@ -2489,9 +2461,7 @@ export const characters: Character[] = [
     affinity: "ZAFIRO / RUMOR / RED",
     accent: "rgba(70, 105, 190, 0.32)",
     faction: "Sol Negro",
-    image: assetImage("arvenn_canon_portrait.png"),
-    portraitPosition: "50% 18%",
-    portraitScale: 1.08,
+    image: assetImage("arvenn_canon_portrait.webp"),
     description: "Elfo de casino y corte, dueño de redes, contratos e informacion; un operador elegante atrapado entre poder, deuda y familia.",
     visualCanon: [
       "Integrante del Sol Negro.",

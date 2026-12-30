@@ -6,7 +6,7 @@ import type { Character } from "@/data/characters";
 export function CharacterCard({ character }: { character: Character }) {
   const style = {
     "--character-accent": character.accent,
-    "--portrait-position": character.portraitPosition ?? "50% 18%",
+    "--portrait-position": character.portraitPosition ?? "50% 0%",
     "--portrait-scale": character.portraitScale ?? 1
   } as CSSProperties;
 
