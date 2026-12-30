@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import { ASSET_BASE, MUSIC_BASE } from "@/data/assets";
 
 type CharacterPortraitProps = {
   src: string;
@@ -14,6 +15,14 @@ type CharacterPortraitProps = {
   decorative?: boolean;
 };
 
+// Si raw.githubusercontent falla (límite de peticiones, corte momentáneo), se
+// prueba el mismo archivo en GitHub Pages antes de mostrar "Retrato pendiente".
+function portraitSources(src: string) {
+  return src.startsWith(ASSET_BASE)
+    ? [src, `${MUSIC_BASE}${src.slice(ASSET_BASE.length)}`]
+    : [src];
+}
+
 export function CharacterPortrait({
   src,
   name,
@@ -24,10 +33,11 @@ export function CharacterPortrait({
   loading,
   decorative = false
 }: CharacterPortraitProps) {
-  const [failedSrc, setFailedSrc] = useState<string | null>(null);
-  const failed = failedSrc === src;
+  const [failure, setFailure] = useState({ src, count: 0 });
+  const failures = failure.src === src ? failure.count : 0;
+  const currentSrc = portraitSources(src)[failures];
 
-  if (failed) {
+  if (!currentSrc) {
     return (
       <div
         className={`character-portrait-fallback${className ? ` ${className}` : ""}`}
@@ -48,14 +58,15 @@ export function CharacterPortrait({
   return (
     <Image
       className={className}
-      src={src}
+      key={currentSrc}
+      src={currentSrc}
       alt={decorative ? "" : `Retrato de ${name}`}
       width={width}
       height={height}
       priority={priority}
       loading={loading}
       unoptimized
-      onError={() => setFailedSrc(src)}
+      onError={() => setFailure({ src, count: failures + 1 })}
     />
   );
 }

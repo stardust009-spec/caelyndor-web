@@ -1066,7 +1066,7 @@ export const characters: Character[] = [
     role: "Dogma, deber y fractura moral",
     affinity: "LLAMA / DOGMA / REDENCIÓN",
     accent: "rgba(210, 190, 170, 0.30)",
-    image: assetImage("alistair_canon_portrait.webp"),
+    image: assetImage("alistair_canon_portrait_v2.webp"),
     profileAudio: {
       enabled: true,
       title: "Alistair Valerius — Crónica de personaje",
