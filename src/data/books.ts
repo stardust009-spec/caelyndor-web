@@ -225,7 +225,7 @@ export const books: Book[] = [
     title: "Iris y la Bruja del Fervor",
     seriesLine: "Una historia de Iris y Noctalypse",
     metadata: "Spin-offs · Aelvarenne",
-    status: "Pulido / portada pendiente",
+    status: "Pulido / portada disponible",
     caption:
       "Hace cuarenta y seis años que no llueve sobre Aelvarenne. Todos conocen el nombre de la bruja; nadie pregunta qué le hicieron.",
     blurb:
