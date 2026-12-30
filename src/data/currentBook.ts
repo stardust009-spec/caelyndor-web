@@ -2,30 +2,31 @@ export type CurrentBook = {
   title: string;
   status: string;
   summary: string;
-  progress: number;
+  /** Porcentaje real. Si no hay una cifra comprobada, se omite y no se dibuja la barra. */
+  progress?: number;
   lastUpdate: string;
   nextMilestone: string;
-  authorNotes: string;
+  /** Nota del autor; si falta, la sección no se muestra. */
+  authorNotes?: string;
   stages: {
     name: string;
     state: string;
-    progress: number;
+    progress?: number;
   }[];
 };
 
 export const currentBook: CurrentBook = {
-  title: "CAELYNDOR I: El Velo rasgado",
-  status: "Borrador en desarrollo",
-  summary: "El libro troncal se encuentra en fase de escritura estructural, con arcos principales definidos y escenas clave en expansión.",
-  progress: 38,
-  lastUpdate: "Se consolidó el mapa emocional del primer acto y la función narrativa del Velo.",
-  nextMilestone: "Cerrar la versión preliminar del segundo acto.",
-  authorNotes: "Placeholder para una nota breve sobre tono, decisiones de canon o estado creativo.",
+  title: "Sizigia: La Compasión también es Violencia",
+  status: "Pulido cerrado",
+  summary:
+    "El primer libro de la saga troncal terminó su pulido en ambas partes. Glaciem, Noctalypse y la primera gran herida de Caelyndor se preparan para llegar al papel.",
+  lastUpdate: "El 29 de diciembre de 2026 se cerró el pulido de la Parte 1 y la Parte 2.",
+  nextMilestone: "Maquetación e impresión.",
   stages: [
-    { name: "Escritura", state: "Activa", progress: 38 },
-    { name: "Edición", state: "Pendiente", progress: 0 },
-    { name: "Portada", state: "Exploración visual", progress: 12 },
-    { name: "Maquetación", state: "Pendiente", progress: 0 },
-    { name: "Impresión", state: "Pendiente", progress: 0 }
+    { name: "Escritura", state: "Completa", progress: 100 },
+    { name: "Edición", state: "Pulido cerrado en ambas partes", progress: 100 },
+    { name: "Portada", state: "Disponible" },
+    { name: "Maquetación", state: "En preparación" },
+    { name: "Impresión", state: "Pendiente" }
   ]
 };

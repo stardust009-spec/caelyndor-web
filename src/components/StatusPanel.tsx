@@ -7,7 +7,7 @@ export function StatusPanel({ book, compact = false }: { book: CurrentBook; comp
       <p className="eyebrow">{book.status}</p>
       <h3>{book.title}</h3>
       <p>{book.summary}</p>
-      <ProgressForge value={book.progress} />
+      {book.progress !== undefined ? <ProgressForge value={book.progress} /> : null}
       {!compact ? (
         <div className="status-panel__details">
           {book.stages.map((stage) => (

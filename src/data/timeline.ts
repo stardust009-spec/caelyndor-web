@@ -55,21 +55,21 @@ export const timelineGroups: TimelineGroup[] = [
         scope: "Saga troncal"
       },
       {
-        title: "El exilio de Kaelión",
-        description:
-          "Glaciem pierde un nombre que el Archivo todavía escribe en voz baja. El exilio de Kaelión deja una grieta en la corte que ningún protocolo ha conseguido cerrar del todo.",
-        scope: "Relato lateral"
-      },
-      {
         title: "El nacimiento de Yuki",
         description:
           "Nace la nieve bajo el umbral. Años después, Valthor la guiará en los protocolos posteriores al Ritual y le informará —con dolor visible— del destino de Lielle.",
         scope: "Saga troncal"
       },
       {
+        title: "El exilio de Kaelión",
+        description:
+          "Glaciem pierde un nombre que el Archivo todavía escribe en voz baja. El exilio de Kaelión deja una grieta en la corte que ningún protocolo ha conseguido cerrar del todo.",
+        scope: "Relato lateral"
+      },
+      {
         title: "La corona pasa a Yuki",
         description:
-          "Nayara cede el trono y Yuki Arhess asume como Reina de Glaciem, con el Alto Consejo como testigo. La nieve bajo el umbral pasa a sostener el umbral entero.",
+          "Yuki Arhess asume como Reina de Glaciem, con el Alto Consejo como testigo. La nieve bajo el umbral pasa a sostener el umbral entero.",
         scope: "Saga troncal"
       },
       {
@@ -136,15 +136,15 @@ export const timelineGroups: TimelineGroup[] = [
     type: "Estado editorial",
     events: [
       {
-        title: "CAELYNDOR I: El Velo rasgado",
+        title: "Sizigia: La Compasión también es Violencia",
         description:
-          "El primer umbral de la saga troncal, actualmente en escritura dentro de la Forja. Su avance público puede seguirse en la sección Nuevo Libro.",
+          "El primer umbral de la saga troncal, con el pulido cerrado en ambas partes. Su avance público puede seguirse en la sección Nuevo Libro.",
         scope: "Saga troncal"
       },
       {
         title: "Cenizas de Nhal",
         description:
-          "Relato lateral planeado: un reino menor que aprende demasiado tarde a leer las señales del cielo. Pensado como lectura opcional después de CAELYNDOR I.",
+          "Relato lateral planeado: un reino menor que aprende demasiado tarde a leer las señales del cielo. Pensado como lectura opcional después de Sizigia.",
         scope: "Relato lateral"
       },
       {

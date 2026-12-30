@@ -35,7 +35,7 @@ export const cosmologyPanels: CosmologyPanel[] = [
     title: "La Rasgadura",
     text:
       "La herida que lo cambió todo. El Velo se abre y lo que cruza no siempre tiene nombre. Desde entonces el Archivo distingue dos clases de registros: los que describen el mundo, y los que describen lo que el mundo dejó entrar.",
-    seeAlso: [{ label: "CAELYNDOR I: El Velo rasgado", href: "/nuevo-libro" }]
+    seeAlso: [{ label: "Sizigia", href: "/nuevo-libro" }]
   },
   {
     id: "los-planos-y-el-cielo",

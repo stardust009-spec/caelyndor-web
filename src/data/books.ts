@@ -54,8 +54,8 @@ export const books: Book[] = [
     order: 1,
     title: "Sizigia",
     subtitle: "La Compasión también es Violencia",
-    metadata: "Saga Troncal · Libro I · Parte 1",
-    status: "Primera parte pulida",
+    metadata: "Saga Troncal · Libro I",
+    status: "Pulido cerrado en ambas partes / portada disponible",
     caption:
       "Cuando el hielo aprende a obedecer demasiado bien, una anomalía aparece en Glaciem para abrir una grieta donde el deber había enterrado la humanidad.",
     blurb:
@@ -71,7 +71,7 @@ export const books: Book[] = [
     title: "Kaelión el incómodo",
     subtitle: "La Tragedia del Incómodo",
     metadata: "Saga Troncal · Libro II",
-    status: "En desarrollo / pendiente de pulido",
+    status: "Pulido / portada pendiente",
     caption:
       "Un príncipe nacido para conquistar descubre que negarse a quemar un reino puede ser la traición más imperdonable de todas.",
     blurb:
@@ -116,7 +116,7 @@ export const books: Book[] = [
     order: 5,
     title: "El Teatro del Orgullo",
     metadata: "Saga Troncal · Libro V",
-    status: "Pendiente de pulido / portada pendiente",
+    status: "Pulido / portada disponible",
     caption:
       "En Luzabrasa, el fuego sube al escenario para enfrentar lo que el orgullo calla cuando el amor ya no cabe en silencio.",
     blurb:
@@ -131,7 +131,7 @@ export const books: Book[] = [
     order: 6,
     title: "Eryndhel: El Deseo de la Fe",
     metadata: "Saga Troncal · Libro VI",
-    status: "Pendiente de pulido / portada pendiente",
+    status: "Pulido / portada pendiente",
     caption:
       "Cuando la fe deja de ser certeza y se vuelve pregunta, una puerta antigua obliga al grupo a medir el peso real de sus deseos.",
     blurb:
@@ -145,16 +145,16 @@ export const books: Book[] = [
     categoryId: "saga-troncal",
     order: 7,
     title: "La Guerra de los Mitos",
-    subtitle: "El Eclipse y la Semilla",
+    subtitle: "Juramentos de Escarcha y Sol",
     metadata: "Saga Troncal · Libro VII",
-    status: "Pendiente de confirmar",
+    status: "Pulido / portada pendiente",
     caption:
       "Cuando una carta anuncia la guerra, los continentes dejan de ser mapas y los mitos comienzan a reclamar sangre, fe y memoria.",
     blurb:
-      "Tras los ecos de Aventhal, una noticia desde Glaciem obliga al grupo a mirar más allá de sus heridas personales. Mythra se mueve, Artanis despierta sus votos antiguos y nuevas figuras cruzan la nieve con juramentos que no conocen frontera. La Guerra de los Mitos: El Eclipse y la Semilla marca el inicio de una etapa mayor para Caelyndor, donde cada reino defiende su verdad y cada mito exige ser recordado.",
+      "Tras los ecos de Aventhal, una noticia desde Glaciem obliga al grupo a mirar más allá de sus heridas personales. Mythra se mueve, Artanis despierta sus votos antiguos y nuevas figuras cruzan la nieve con juramentos que no conocen frontera. La Guerra de los Mitos: Juramentos de Escarcha y Sol marca el inicio de una etapa mayor para Caelyndor, donde cada reino defiende su verdad y cada mito exige ser recordado.",
     tone: "Fantasía épica, política y bélica; expansión continental, juramentos sagrados, tensiones entre reinos, memoria histórica, honor, estrategia y consecuencias de guerra.",
     ctaLabel: "Ver ficha",
-    targetCoverFile: "la-guerra-de-los-mitos-el-eclipse-y-la-semilla.webp"
+    targetCoverFile: "la-guerra-de-los-mitos-juramentos-de-escarcha-y-sol.webp"
   },
   {
     id: "el-rey-ceniza",
@@ -217,6 +217,22 @@ export const books: Book[] = [
     tone: "Fantasía emocional, oscura y de formación; renacimiento élfico, entrenamiento de asesinos, amistad dolorosa, rivalidad, destino impuesto, memoria traumática, infancia marcada y crecimiento brutal.",
     ctaLabel: "Ver ficha",
     targetCoverFile: "faelan-susurro-nocturno-la-bestia-la-flor-y-la-muerte.webp"
+  },
+  {
+    id: "iris-y-la-bruja-del-fervor",
+    categoryId: "spin-offs",
+    order: 3,
+    title: "Iris y la Bruja del Fervor",
+    seriesLine: "Una historia de Iris y Noctalypse",
+    metadata: "Spin-offs · Aelvarenne",
+    status: "Pulido / portada pendiente",
+    caption:
+      "Hace cuarenta y seis años que no llueve sobre Aelvarenne. Todos conocen el nombre de la bruja; nadie pregunta qué le hicieron.",
+    blurb:
+      "Una ciudad arrastró a una mujer hasta su plaza, y desde aquel día el sol no volvió a soltarla. Cuarenta y seis años después, Aelvarenne vive de noche, raciona el agua y teme a la Bruja del Fervor. Cuando el calor alcanza los bosques de Sylvalis, Lyzi envía a Noctalypse para darle a la ciudad unas horas de sombra. Allí encuentra a Iris, archivera del Convento de la Última Vigilia, que lleva media vida ordenando papeles ajenos y está a punto de abrir el que Aelvarenne nunca quiso leer.",
+    tone: "Fantasía trágica, íntima y luminosa; sequía, memoria colectiva, justicia tardía, misterio de archivo, sombra que protege y una ciudad obligada a mirar.",
+    ctaLabel: "Ver ficha",
+    targetCoverFile: "iris-y-la-bruja-del-fervor.webp"
   },
   {
     id: "el-escritorio-de-destino",

@@ -123,9 +123,11 @@ function renderBody(key: Exclude<CasaObjeto, "libro">, content: CasaContent): Re
       return (
         <>
           <p className="casa-panel__lead">{content.forja.title}</p>
-          <div className="casa-progress" role="img" aria-label={`Avance: ${content.forja.progress}%`}>
-            <span style={{ width: `${content.forja.progress}%` }} />
-          </div>
+          {content.forja.progress !== undefined ? (
+            <div className="casa-progress" role="img" aria-label={`Avance: ${content.forja.progress}%`}>
+              <span style={{ width: `${content.forja.progress}%` }} />
+            </div>
+          ) : null}
           <dl className="casa-facts">
             <div>
               <dt>Estado</dt>

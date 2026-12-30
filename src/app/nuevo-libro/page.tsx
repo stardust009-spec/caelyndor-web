@@ -15,7 +15,7 @@ export default function NewBookPage() {
         <SectionIntro
           eyebrow="Nuevo libro"
           title="Ahora en la Forja"
-          text="Panel público de avance para el libro actual, diseñado para actualizarse sin tocar componentes."
+          text="El libro que hoy está sobre el yunque y el punto exacto en que se encuentra."
         />
         <div className="forge-layout">
           <StatusPanel book={currentBook} />
@@ -27,7 +27,9 @@ export default function NewBookPage() {
                   <h3>{stage.name}</h3>
                   <p>{stage.state}</p>
                 </div>
-                <ProgressForge value={stage.progress} label={`Progreso de ${stage.name}`} />
+                {stage.progress !== undefined ? (
+                  <ProgressForge value={stage.progress} label={`Progreso de ${stage.name}`} />
+                ) : null}
               </div>
             ))}
           </section>
@@ -41,10 +43,12 @@ export default function NewBookPage() {
             <p className="eyebrow">Próximo hito</p>
             <p>{currentBook.nextMilestone}</p>
           </article>
-          <article>
-            <p className="eyebrow">Notas del autor</p>
-            <p>{currentBook.authorNotes}</p>
-          </article>
+          {currentBook.authorNotes ? (
+            <article>
+              <p className="eyebrow">Notas del autor</p>
+              <p>{currentBook.authorNotes}</p>
+            </article>
+          ) : null}
         </div>
       </div>
     </section>

@@ -1763,37 +1763,224 @@ export const characters: Character[] = [
   {
     slug: "temari-calabruna",
     name: "Temari Calabruña",
-    title: "La risa bajo la luna torcida",
-    role: "Brujeria, juego y amenaza lateral",
-    affinity: "Luna / Calabaza / Sortilegio",
+    title: "La Vocera del Huerto",
+    role: "Aprendiz de mercader y compañera de Aelwyn",
+    affinity: "Tierra / Huerto / Camino",
     accent: "#d0834f",
     image: assetImage("temariC_canon_portrait.webp"),
-    description: "Su encanto parece inocente hasta que el mundo recuerda que algunas bromas tambien son maldiciones.",
-    visualCanon: ["Naranjas apagados", "Silueta juguetona pero oscura", "Detalles lunares y de brujeria"]  },
+    description: "Semihumana con orejas de conejo, una colita que cambia de color con las estaciones y un don que pocos se toman en serio: conversa con las frutas y las verduras.",
+    narrativeSection: {
+      title: "La que escucha lo que nadie escucha",
+      lead: "«Las cebollas suelen tener muy buenas intuiciones sobre el clima.» Temari lo dice en serio.",
+      paragraphs: [
+        "Viene de Qaebrog’thar, aunque nunca ha pertenecido a ningún sitio fijo. Se preparaba para ser una gran mercader, de esas que pueden llegar a cualquier parte sin perder el sabor de sus tomates, y viajaba con un carretón que hacía brotar pasto donde se detenía.",
+        "Conversa con las frutas y las verduras desde que nació. Por ellas se entera de quién vive en una casa, hacia dónde sigue un camino y de todos los chismes del pueblo. Los árboles y las plantas decorativas no le hablan, y ella lo agradece: no quiere escuchar al mismo árbol quejarse cada noche.",
+        "Cuando Aelwyn le ofreció seguir viaje a su lado, le pidió una sola promesa: que no se hiciera la heroína. Temari la acompaña desde entonces con los bolsillos llenos de cosas útiles y muy poca disposición al silencio."
+      ]
+    },
+    details: [
+      {
+        title: "Resonancia Botánica",
+        type: "Don",
+        text: "Su voz viaja en cadena: una parra le pasa el mensaje a un olivo, el olivo a un campo de trigo, y desde ahí algo sigue avanzando bajo tierra. Las raíces también le contestan. A veces a gritos."
+      },
+      {
+        title: "Salto de Raíz",
+        type: "Forma de viajar",
+        text: "Una fruta seca, un trozo de pan sin corteza y una semilla envuelta en musgo. Con esa ofrenda al dios de los caminos y algo de fe, la tierra abre paso. Tiene límite de peso: no se recomienda con una carreta llena de cebollas ni con elefantes mágicos."
+      },
+      {
+        title: "Los puerros",
+        type: "Miedo confeso",
+        text: "Son muy juzgones. Pide que no le pregunten."
+      }
+    ],
+    bonds: [
+      {
+        name: "Aelwyn Solrenhal",
+        description: "La paladín que la tomó bajo su protección. Temari le devolvió algo que Aelwyn creía perdido: la risa.",
+        href: "/personajes/aelwyn-solrenhal"
+      },
+      {
+        name: "Odrim Vaelkoren",
+        description: "Reconoció en ella a la hija elegida por la tierra gracias a una nota antigua de sus cuadernos.",
+        href: "/personajes/odrim-vaelkoren"
+      },
+      {
+        name: "Lira Eserine Valendia",
+        description: "Compañera de grupo y razón suficiente para preguntar qué lleva una poción antes de beberla.",
+        href: "/personajes/lira-eserine-valendia"
+      }
+    ],
+    relatedStories: [
+      {
+        title: "La Guerra de los Mitos",
+        type: "Libro VII",
+        description: "El libro donde Temari se cruza con Aelwyn y su camino deja de ser el de una mercader.",
+        href: "/libros"
+      },
+      {
+        title: "Temari Calabruña — La Vocera del Huerto",
+        type: "Canción",
+        description: "Su presentación en el Archivo Sonoro.",
+        href: "/musica"
+      }
+    ],
+    archive: {
+      fullName: "Temari Calabruña",
+      apparentAge: "17 años",
+      race: "Semihumana, con rasgos de conejo",
+      originRegion: "Qaebrog’thar",
+      elementPath: "Tierra",
+      professionRole: "Aprendiz de mercader"
+    },
+    personality: "Cálida, conversadora y pésima para el silencio, pero muy buena escuchando. Les tiene miedo a los puerros: dice que son demasiado juzgones.",
+    visualCanon: ["Orejas largas y moteadas de conejo", "Una colita que cambia con las estaciones", "Verdes de musgo y naranjos de huerto"]  },
   {
     slug: "odrim-vaelkoren",
     name: "Odrim Vaelkoren",
-    title: "El peso de la piedra jurada",
-    role: "Custodio, resistencia y deuda antigua",
-    affinity: "Piedra / Hierro / Fortaleza",
+    title: "El Alquimista de la Corte de las Sombras",
+    role: "Escriba, maestro de Lira y tejedor de la Urdimbre",
+    affinity: "Conexión / Urdimbre / Alquimia",
     accent: "#9a8f7b",
     image: assetImage("odrim_canon_portrait.webp"),
     anatomyNote: {
       short: "12 dedos funcionales de nacimiento, seis en cada mano.",
       extended: "Posee 12 dedos funcionales de nacimiento —seis en cada mano—, una singularidad anatómica que alimenta su precisión en la digitación arcana compleja."
     },
-    description: "Una voluntad tallada por derrotas viejas, mas cercana a una muralla que a una promesa facil.",
-    visualCanon: ["Grises calidos", "Materialidad pesada", "Rasgos de resistencia contenida"]  },
+    description: "Alquimista de manos de seis dedos y piel recorrida por costuras, como si lo hubieran reconstruido muchas veces. Teje hilos de Urdimbre y tres libros lo siguen flotando a la altura del hombro.",
+    narrativeSection: {
+      title: "El hombre que cose lo que otros dan por perdido",
+      lead: "«Cuando el problema es un muro inquebrantable, no se golpea. Se disuelve.»",
+      paragraphs: [
+        "De los seis dedos de cada mano salen los hilos de la Urdimbre. Con ellos puede coser carne, tendones y canales de aura, y basta mirar las puntadas que le recorren los brazos y el cuello para sospechar que alguna vez él también necesitó costura.",
+        "Enseña como trabaja: sin adornos. Dice que las pociones atractivas no le interesan, le interesan las que funcionan. Y a quien celebra haber salido vivo de un experimento le recuerda que haber sobrevivido no significa haber tenido razón.",
+        "Su mayor prueba de paciencia tiene el cabello rosa. Una mañana le pidió a Lira huevos para el desayuno. Todavía no se recupera."
+      ]
+    },
+    details: [
+      {
+        title: "La Urdimbre",
+        type: "Poder",
+        text: "Hilos que teje entre los dedos y que se funden con aquello que reparan. También le permiten leer un organismo a distancia."
+      },
+      {
+        title: "La cantimplora",
+        type: "Doctrina",
+        text: "«El aura no es un río infinito. Es una cantimplora.» Cada hechizo es un sorbo, y si alguien insiste más allá de su reserva, el agua se pudre dentro."
+      },
+      {
+        title: "La demostración de las sillas",
+        type: "Lección",
+        text: "Pide a todos que imaginen una silla y cada uno describe una distinta. Así explica por qué una técnica ajena nunca se copia del todo."
+      }
+    ],
+    bonds: [
+      {
+        name: "Lira Eserine Valendia",
+        description: "Su alumna. Brillante, impredecible y responsable de que la mantequilla sea ilegal en su cocina.",
+        href: "/personajes/lira-eserine-valendia"
+      },
+      {
+        name: "Temari Calabruña",
+        description: "Supo quién era antes de que ella pudiera explicarlo.",
+        href: "/personajes/temari-calabruna"
+      }
+    ],
+    relatedStories: [
+      {
+        title: "La Guerra de los Mitos",
+        type: "Libro VII",
+        description: "Donde aparece junto a Lira y su mesa de alquimia deja de ser el lugar más peligroso del mapa.",
+        href: "/libros"
+      },
+      {
+        title: "Solo Eran Huevos",
+        type: "Canción",
+        description: "El desayuno magnocósmico, según sus dos sobrevivientes. Lira. Solo. Eran. Huevos.",
+        href: "/musica"
+      }
+    ],
+    archive: {
+      fullName: "Odrim Vaelkoren",
+      race: "Humano",
+      elementPath: "Conexión",
+      professionRole: "Alquimista y escriba de la Corte de las Sombras"
+    },
+    personality: "Seco, metódico y exigente. Para él, sobrevivir a un experimento no significa haber tenido razón.",
+    visualCanon: ["Costuras en brazos y cuello", "Tres libros flotando junto al hombro", "Lentes, barba y un bastón con una joya"]  },
   {
     slug: "lira-eserine-valendia",
     name: "Lira Eserine Valendia",
-    title: "La elegia de la corte velada",
-    role: "Nobleza, secreto y deuda heredada",
-    affinity: "Cristal / Linaje / Juramento",
+    title: "La Alquimista del Caos",
+    role: "Alumna de Odrim y alquimista de alto riesgo",
+    affinity: "Alquimia / Musgo / Caos",
     accent: "#c7a7ff",
     image: assetImage("lira_canon_portrait.webp"),
-    description: "Una figura de salon y sentencia, entrenada para convertir la delicadeza en una forma precisa de poder.",
-    visualCanon: ["Elegancia palida", "Detalles de nobleza arcana", "Mirada contenida y ceremonial"]  },
+    description: "Alumna de Odrim, de cabello rosa y entusiasmo peligroso. Donde apoya la mano aparece musgo; donde apoya una sartén, conviene tener una salida cerca.",
+    narrativeSection: {
+      title: "¡La alquimia debería tener arte!",
+      lead: "«Alto riesgo, alta recompensa. Ese es mi lema y el de la ciencia moderna.»",
+      paragraphs: [
+        "Tiene su tienda en los Bosques de Althara y se presenta, sin una gota de pudor, como la Alquimista del Caos. A sus pies brotan pequeños tallos que se marchitan al rato, como si también ellos quisieran ver qué está preparando.",
+        "Sus fórmulas funcionan más seguido de lo que Odrim quisiera admitir. Un perfume suyo dedicado a la reina Yuki, del mismo color glaciar de sus ojos, se vendió por montones hasta entre los soldados de hielo, aunque era perfume de mujer.",
+        "Después están los otros días. Una mañana le pidieron huevos y terminó naciendo una confederación de hongos, con senado propio dentro de una ensaladera."
+      ]
+    },
+    details: [
+      {
+        title: "Poción de Sueño Esmeralda",
+        type: "Éxito documentado",
+        text: "Grado 4. Duerme a una manada completa y deja en el aire un olor a menta y vainilla."
+      },
+      {
+        title: "El Ingrediente Secreto",
+        type: "Peligro Biológico Clase 3",
+        text: "Así lo tiene catalogado Odrim. Entre los efectos posibles figura una tercera oreja en la frente, funcional o meramente decorativa. Lira asegura que ya lo equilibró."
+      },
+      {
+        title: "Sus pactos",
+        type: "Invocación",
+        text: "Los convoca a viva voz y con toda la teatralidad posible. A quién llama exactamente es una pregunta que el Archivo no ha logrado responder."
+      }
+    ],
+    bonds: [
+      {
+        name: "Odrim Vaelkoren",
+        description: "Su maestro. Le ha repetido mil veces las mismas advertencias, y ella ha encontrado mil formas de rodearlas.",
+        href: "/personajes/odrim-vaelkoren"
+      },
+      {
+        name: "Portobello Primero",
+        description: "Líder revolucionario, fundador de CarniMycos y consecuencia directa de un desayuno. «¡Ni una seta más en mantequilla!»"
+      },
+      {
+        name: "Temari Calabruña",
+        description: "Compañera de grupo, confidente de las verduras y ocasional sujeto de prueba.",
+        href: "/personajes/temari-calabruna"
+      }
+    ],
+    relatedStories: [
+      {
+        title: "La Guerra de los Mitos",
+        type: "Libro VII",
+        description: "Donde Lira y Odrim se suman al camino de los demás. Las cocinas tiemblan.",
+        href: "/libros"
+      },
+      {
+        title: "Solo Eran Huevos",
+        type: "Canción",
+        description: "Aceite de trufa encantada, un huevo del Plano de los Pollos Incorpóreos y champiñones que jamás debían tocar metal caliente. Ella lo canta mejor.",
+        href: "/musica"
+      }
+    ],
+    archive: {
+      fullName: "Lira Eserine Valendia",
+      race: "Humana",
+      professionRole: "Alquimista, alumna de Odrim"
+    },
+    personality: "Impulsiva, alegre y convencida de que la alquimia debería tener arte. Invoca sus pactos a viva voz y con toda la teatralidad que la ocasión permita.",
+    visualCanon: ["Cabello rosa", "Musgo bajo la palma y brotes a sus pies", "Pociones de alto riesgo"]  },
   {
     slug: "aria-ventoleve",
     name: "Aria Ventoleve",
@@ -2359,11 +2546,11 @@ export const characters: Character[] = [
     slug: "nayara",
     name: "Nayara",
     title: "REGINA GLACIEI",
-    role: "Reina madre de Glaciem y autoridad contenida",
+    role: "Reina de Glaciem antes de Yuki y autoridad contenida",
     affinity: "HIELO / CORONA / DEBER",
     accent: "rgba(159, 207, 213, 0.30)",
     image: assetImage("nayara_canon_portrait.webp"),
-    description: "La Regina Glaciei que sostuvo el deber con cálculo sereno hasta ceder el trono a su hija Yuki; madre y reina, con una ternura que rara vez se permite mostrarse.",
+    description: "La Regina Glaciei que sostuvo el deber con cálculo sereno; reina de Glaciem y madre de Yuki, con una ternura que rara vez se permitió mostrar.",
     visualCanon: ["Autoridad glacial", "Corona y deber", "Ternura contenida bajo compostura regia"]  },
   {
     slug: "valthor",

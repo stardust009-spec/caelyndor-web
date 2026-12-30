@@ -48,7 +48,7 @@ export const glossaryEntries: GlossaryEntry[] = [
       "Membrana entre el mundo material y lo astral. Mientras estuvo entero, los reinos pudieron fingir que la noche tenía límites. Su integridad divide la historia de Caelyndor en un antes y un después, y su rasgadura es el eje de la saga troncal.",
     seeAlso: [
       { label: "Cronología", href: "/cronologia" },
-      { label: "CAELYNDOR I: El Velo rasgado", href: "/nuevo-libro" }
+      { label: "Sizigia", href: "/nuevo-libro" }
     ]
   },
   {
@@ -283,7 +283,7 @@ export const glossaryEntries: GlossaryEntry[] = [
     categorySlug: "conceptos-del-archivo",
     category: "Conceptos del Archivo",
     definition:
-      "Espacio editorial donde se forja el libro en curso. Su estado se publica en el portal: escritura, edición, portada, maquetación e impresión, cada proceso con su propio avance. Hoy arde con CAELYNDOR I: El Velo rasgado.",
+      "Espacio editorial donde se forja el libro en curso. Su estado se publica en el portal: escritura, edición, portada, maquetación e impresión, cada proceso con su propio avance. Hoy arde con Sizigia, el primer libro de la saga troncal.",
     seeAlso: [{ label: "Nuevo Libro", href: "/nuevo-libro" }]
   },
   {
