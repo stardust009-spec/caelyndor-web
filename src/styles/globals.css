@@ -5890,7 +5890,7 @@ body.has-music-player {
 
 .book-cover3d__object {
   position: relative;
-  aspect-ratio: 9 / 16;
+  aspect-ratio: 2 / 3;
   overflow: hidden;
   border: 1px solid rgba(231, 225, 235, 0.14);
   border-radius: 10px;
